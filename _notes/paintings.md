@@ -95,3 +95,4 @@ One per post, never reused. Paintings, prints, photographs, anything with a usab
 | 2026-08-22-cheap-obsessions | Albrecht Dürer | Young Hare (1502) | File:Albrecht Dürer - Hare, 1502 - Google Art Project.jpg |
 | 2026-10-13-the-hedge | William Morris | Trellis, wallpaper (designed 1862) | File:Trellis MET DP306738.jpg (CC0) |
 | 2026-10-30-small-crews | J. M. W. Turner | The Fighting Temeraire (1839) | File:The Fighting Temeraire, JMW Turner, National Gallery.jpg |
+| 2026-11-01-situations-and-prompts | Caspar David Friedrich | Moonrise over the Sea (1822) | File:Caspar David Friedrich - Mondaufgang am Meer - Google Art Project.jpg |
