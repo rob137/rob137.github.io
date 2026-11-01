@@ -7,6 +7,9 @@
 - No short sentences for dramatic effect - understated British tone, not punchy
 - Avoid AI tells: "Not X because Y" + em dash, excessive hedging
 - Push after every change - easier to review in browser
+- Publish without asking: draft, self-edit, push, then tell Rob what changed (Rob, 1 Nov 2026: "you should just publish stuff... You don't need to stop and ask me each time")
+- A winding opening is fine when the scene-setting earns the point; this is a blog post, not an essay, so don't front-load the big idea (1 Nov 2026)
+- Raw dictation that touches work, colleagues, volunteering or personal life stays out of `_notes/` (the repo is public)
 
 ## Drafting workflow
 1. Save raw transcript to `_notes/` first
