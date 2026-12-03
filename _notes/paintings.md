@@ -97,3 +97,4 @@ One per post, never reused. Paintings, prints, photographs, anything with a usab
 | 2026-10-30-small-crews | J. M. W. Turner | The Fighting Temeraire (1839) | File:The Fighting Temeraire, JMW Turner, National Gallery.jpg |
 | 2026-11-01-situations-and-prompts | Caspar David Friedrich | Moonrise over the Sea (1822) | File:Caspar David Friedrich - Mondaufgang am Meer - Google Art Project.jpg |
 | 2026-11-01-taste-in-plain-sight | Tawaraya Sōtatsu | Wind God and Thunder God screens (early 17th century) | File:Wind God and Thunder God Screens by Tawaraya Sotatsu hi-res.png |
+| 2026-12-03-mikes-tokens | Winslow Homer | The Fog Warning (1885) | File:Winslow Homer - The Fog Warning - Google Art Project.jpg |
