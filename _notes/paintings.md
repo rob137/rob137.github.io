@@ -98,3 +98,4 @@ One per post, never reused. Paintings, prints, photographs, anything with a usab
 | 2026-11-01-situations-and-prompts | Caspar David Friedrich | Moonrise over the Sea (1822) | File:Caspar David Friedrich - Mondaufgang am Meer - Google Art Project.jpg |
 | 2026-11-01-taste-in-plain-sight | Tawaraya Sōtatsu | Wind God and Thunder God screens (early 17th century) | File:Wind God and Thunder God Screens by Tawaraya Sotatsu hi-res.png |
 | 2026-12-03-mikes-tokens | Winslow Homer | The Fog Warning (1885) | File:Winslow Homer - The Fog Warning - Google Art Project.jpg |
+| 2026-12-04-machine-god-transcript | John Pye after J. M. W. Turner | A View of Oxford from the Abingdon Road, engraving (1818) | File:John Pye - A View of Oxford from the Abingdon Road - B1977.14.6570 - Yale Center for British Art.jpg (CC0) |
