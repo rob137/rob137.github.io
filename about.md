@@ -11,6 +11,25 @@ Before software I was an Intelligence Corps officer in the British Army. Before 
 
 This blog is where I write about things I'm noticing. I also have a podcast called [Liminal Time](https://liminaltimepodcast.com). See also: [what I'm doing now](/now/).
 
+## Start here
+
+### Writing
+
+- **[First Contact]({% post_url 2026-01-03-first-contact %})**: What military planning and delegation can teach us about working with AI agents.
+- **[BDD With the Excuses Removed]({% post_url 2026-03-25-bdd-with-the-excuses-removed %})**: Why clear specifications matter, and what happens when they drift away from the software they describe.
+- **[Hedge]({% post_url 2026-10-13-the-hedge %})**: Where customer knowledge, judgement and accountability fit as software gets easier to reproduce.
+
+[All posts]({{ '/' | relative_url }})
+
+### Liminal Time
+
+Conversations with people I find interesting, recorded wherever we happen to be.
+
+- **[Clocked the Game](https://creators.spotify.com/pod/profile/new-me81/episodes/Clocked-the-Game-e3ru41d)**: Shay Ijaz, founder of Passivae, on careers, cold approaches and what changes when money stops being the point.
+- **[Two Truths](https://creators.spotify.com/pod/profile/new-me81/episodes/Two-Truths-e3sbohs)**: A night walk along the Thames with Will, a plumber, talking about parenting, meditation and consciousness.
+
+[All episodes](https://liminaltimepodcast.com)
+
 <div class="social-links" style="display: flex; gap: 1.2rem; margin-top: 2rem;">
   <a href="https://x.com/probkirby" aria-label="X" style="color: var(--color-text); display: inline-block;">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
