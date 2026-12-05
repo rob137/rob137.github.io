@@ -2,6 +2,7 @@
 layout: post
 title: "The Music Stopped"
 date: 2026-01-02 13:30:00 +0000
+excerpt: "The terminal-versus-IDE argument keeps going, while the work inside both is converging on agents, chat and review."
 ---
 
 ![A woman at a harpsichord, a man with a lute and a standing singer in a room hung with paintings, a chequered floor in front](/assets/images/2026-01-02-the-music-stopped-painting.webp){: width="1426" height="1600"}

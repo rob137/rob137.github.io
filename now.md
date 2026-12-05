@@ -2,31 +2,28 @@
 layout: default
 title: Now
 permalink: /now/
+description: "What Rob Kirby is doing now: Bach, leg locks, Liminal Time, family recordings and a little reading."
 ---
 # Now
 
-*This is a [now page](https://nownownow.com/about). It's what I'd tell a friend I hadn't seen in a year.*
+*5 December 2026. A [now page](https://nownownow.com/about), for the things that change.*
 
-**Last updated:** October 2026
+School, nursery, work, dogs, and seeing family in the gaps. It's a good sort of busy, though the days seem to be going particularly quickly. I'm trying to record more of the everyday stuff while we're in it.
 
-## Family
+## Piano
 
-Finding interesting children's fiction for the girls. The latest discovery is the [Frog and Toad](https://en.wikipedia.org/wiki/Frog_and_Toad) books. The [Moomin](https://en.wikipedia.org/wiki/Moomins) books and the [90s TV series](https://en.wikipedia.org/wiki/Moomin_(1990_TV_series)) are having a moment too.
-
-Lots of spare-time experiments on a ChatGPT Pro subscription, a mixture of 6.1 Pro for the thinking and Work for the automations, letting it take on a lot of the boring supporting tasks around family life. It has turned picking them off into something of a game. Going well so far.
-
-## Books and Music
-
-Piano is in a holding pattern while the kids keep me busy. Gradually learning Koji Kondo pieces: the Kokiri Forest theme and "Inside a House" from Ocarina of Time, and Clock Town Day 1 from Majora's Mask.
-
-Selling off a lot of books. I read snippets of the outgoing ones when I can, but most of them haven't been opened in several years and were ornaments really, so let's get real. If I miss one I can buy it back, and that turns out to be a decent filter.
-
-## Podcast
-
-[Liminal Time](https://liminaltimepodcast.com) is having a second wind after a busy summer. Alongside it I'm starting a [video project](https://www.youtube.com/watch?v=-X8UKvIGkec) with [James Thompson](https://x.com/jamesjamtho). I keep an eye out for new guests, though family and work make it easy to stay within my own network. If you'd be interested in coming on, do get in touch.
+After spending much of the year learning Koji Kondo pieces, I'm working very slowly through Bach's C-sharp major prelude from Book II of the *Well-Tempered Clavier* ([sheet music, PDF](https://www.tobis-notenarchiv.de/bach/10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0872.pdf)). It sounds lovely even at the speed I can manage, and seems sufficiently unobtrusive that the household can tolerate the number of repetitions involved.
 
 ## BJJ
 
-Brown belt, but for leg locks I'm still basically a two-stripe white belt. This is the year. Finally learning them to a basic level, mainly the principles rather than lots of fancy attacks. All roads still lead to ankle locks.
+Brown belt, finally making some headway with leg locks. In late November I forbade myself straight ankle locks, the one option I could reliably fall back on. With that removed, I started finding heel hooks, kneebars and positions I'd never properly explored. Being good enough at one small thing had been keeping me a beginner at the rest. Plenty to learn, and still no plans to compete.
 
-I may also be working on a [rashguard project](https://liminalfightwear.com). More on that soon.
+## Audio
+
+[Liminal Time](https://liminaltimepodcast.com) has been one of the pleasures of the year. Long conversations with people I know, alongside [recording talks and Q&As]({% post_url 2026-12-04-machine-god-transcript %}), with more guests lined up. People seem surprisingly happy to make time for a long conversation when there's a reason to have one.
+
+At home we're recording poems for the girls' Yoto. “Let's make a recording” turns out to be a good reason to sit down together and choose something to read. [Field recording]({% post_url 2026-01-05-field-recording %}) provides a similar excuse to stop and listen. I'm also enjoying the equipment rabbit hole, while trying to keep it cheap.
+
+## Reading
+
+Rather less than I'd like. Currently dipping into Geoffrey Ashe's [*Camelot and the Vision of Albion*](https://books.google.com/books/about/Camelot_and_the_Vision_of_Albion.html?id=_SsJAQAAIAAJ) and enjoying Rory Sutherland's [*Alchemy*](https://www.penguin.co.uk/books/430379/alchemy-by-rory-sutherland/9780753556528).

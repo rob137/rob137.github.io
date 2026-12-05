@@ -1,28 +1,23 @@
 # Site settings
-title: Robert Kirby's Blog
-description: Notes on working alongside AI — what changes, what doesn't, and what it's doing to us.
+title: Robert Kirby
+description: Writing on AI, software and learning, and Liminal Time, a podcast of unhurried conversations.
 author: Robert Kirby
+lang: en-GB
 email: rob137@users.noreply.github.com
+podcast_url: "https://liminaltimepodcast.com"
 
 # URL settings - update 'baseurl' if hosting in a subdirectory
 url: "https://rob137.github.io"
 baseurl: ""
 
-# Navigation
-header_pages:
-  - about.md
-
 # Build settings
 markdown: kramdown
 highlighter: rouge
 permalink: /:year/:month/:day/:title/
+timezone: Etc/UTC
 
 plugins:
   - jekyll-seo-tag
-
-# Pagination (optional, requires jekyll-paginate plugin)
-# paginate: 5
-# paginate_path: "/page:num/"
 
 # Exclude from build
 exclude:

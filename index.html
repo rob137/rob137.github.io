@@ -1,42 +1,24 @@
 ---
 layout: default
-title: Home
+title: Writing and conversations
+description: Rob Kirby on AI, software and learning, with selected writing and the Liminal Time podcast.
 ---
-<ul class="post-list">
-  {% for post in site.posts %}
-  <li class="post-list-item">
-    <h2 class="post-list-title">
-      {% assign parts = post.content | split: 'src="/assets/images/' %}{% if parts.size > 1 %}{% assign opener = parts[1] | split: '"' | first %}{% endif %}
-      <a href="{{ post.url | relative_url }}"{% if opener %} data-img="{{ '/assets/images/' | append: opener | relative_url }}"{% endif %}>{{ post.title }}</a>
-    </h2>
-    <p class="post-list-meta">
-      <time datetime="{{ post.date | date_to_xmlschema }}">
-        {{ post.date | date: "%B %-d, %Y" }}
-      </time>
-    </p>
-    {% if post.excerpt %}
-    <p class="post-list-excerpt">{{ post.excerpt | strip_html | truncatewords: 50 }}</p>
-    {% endif %}
-  </li>
-  {% endfor %}
-</ul>
+<header class="home-intro">
+  <h1>Writing and conversations</h1>
+  <p>I'm Rob Kirby, a software developer near Oxford. I write about working with AI and things I'm trying to understand. I also host <a href="{{ site.podcast_url }}">Liminal Time</a>, a podcast of unhurried conversations.</p>
+  <p class="intro-links"><a href="{{ '/about/' | relative_url }}">About me</a> <span aria-hidden="true">&middot;</span> <a href="{{ '/now/' | relative_url }}">What I'm doing now</a></p>
+</header>
 
-{% if site.posts.size == 0 %}
-<p>No posts yet. Check back soon!</p>
-{% endif %}
+<section class="home-section" aria-labelledby="start-here">
+  <h2 id="start-here">Start here</h2>
+  {% include selected-writing.html %}
+</section>
 
-<script>
-  // Fetch a post's opening image when its title is hovered, so it is cached before the click
-  const warmed = new Set();
-  const warm = a => {
-    const src = a.dataset.img;
-    if (!src || warmed.has(src)) return;
-    warmed.add(src);
-    new Image().src = src;
-  };
-  document.querySelectorAll('a[data-img]').forEach(a => {
-    a.addEventListener('pointerenter', () => warm(a));
-    a.addEventListener('focus', () => warm(a));
-    a.addEventListener('touchstart', () => warm(a), { passive: true });
-  });
-</script>
+<section class="home-section" aria-labelledby="latest">
+  <div class="section-heading">
+    <h2 id="latest">Latest</h2>
+    <a href="{{ '/writing/' | relative_url }}">All writing &rarr;</a>
+  </div>
+  {% include post-list.html limit=6 heading=3 %}
+  <p><a href="{{ '/writing/' | relative_url }}">Browse all {{ site.posts.size }} posts &rarr;</a></p>
+</section>

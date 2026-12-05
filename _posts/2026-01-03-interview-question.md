@@ -67,7 +67,7 @@ The half-life of interview questions is getting shorter.
 
 ## The bigger point
 
-There's a big difference between someone who knows how to code and someone who knows how to create a great product. You could argue the latter is a superset of the former - especially when you [shrink team sizes](/2026/01/03/position-before-submission.html) sufficiently.
+There's a big difference between someone who knows how to code and someone who knows how to create a great product. You could argue the latter is a superset of the former - especially when you [shrink team sizes]({% post_url 2026-01-03-position-before-submission %}) sufficiently.
 
 Hiring is becoming a major concern as tools and workflows shift. What we're looking for keeps changing. The field is becoming less specialised. The boundaries are fuzzing up.
 

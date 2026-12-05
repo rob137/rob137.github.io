@@ -2,6 +2,7 @@
 layout: post
 title: "Voice First"
 date: 2026-01-02 08:00:00 +0000
+excerpt: "Recording bedtime stories for my daughter turned into a lesson in how much you can do before you know how."
 ---
 
 ![Ulysses bound to the mast of his ship while bird-bodied sirens swoop over the rowers in a narrow strait](/assets/images/2026-01-02-voice-first-painting.webp){: width="1600" height="785"}

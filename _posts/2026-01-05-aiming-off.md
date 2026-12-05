@@ -56,6 +56,6 @@ The [horseless carriage](/2026/01/02/golden-retriever-problem/) instinct is stro
 
 ## The inkblot
 
-I keep coming back to the [inkblot strategy](/2026/01/03/first-contact/#the-inkblot-strategy). Small bets, fast iteration, willingness to be wrong. It's the only approach that makes sense when you can't see clearly.
+I keep coming back to the [inkblot strategy]({% post_url 2026-01-03-first-contact %}#inkblot-strategy). Small bets, fast iteration, willingness to be wrong. It's the only approach that makes sense when you can't see clearly.
 
 Lead the target. Adjust. Fire again.
