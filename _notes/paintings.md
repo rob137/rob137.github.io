@@ -99,4 +99,3 @@ One per post, never reused. Paintings, prints, photographs, anything with a usab
 | 2026-11-01-taste-in-plain-sight | Tawaraya Sōtatsu | Wind God and Thunder God screens (early 17th century) | File:Wind God and Thunder God Screens by Tawaraya Sotatsu hi-res.png |
 | 2026-12-03-mikes-tokens | Winslow Homer | The Fog Warning (1885) | File:Winslow Homer - The Fog Warning - Google Art Project.jpg |
 | 2026-12-04-machine-god-transcript | John Pye after J. M. W. Turner | A View of Oxford from the Abingdon Road, engraving (1818) | File:John Pye - A View of Oxford from the Abingdon Road - B1977.14.6570 - Yale Center for British Art.jpg (CC0) |
-| 2026-12-05-a-week-per-token | Katsushika Hokusai | In the Mountains of Tōtōmi Province, from Thirty-six Views of Mount Fuji (c. 1830–32) | File:冨嶽三十六景 遠江山中-In the Mountains of Tōtomi Province (Tōtomi sanchū), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) MET DP140988.jpg (CC0) |
