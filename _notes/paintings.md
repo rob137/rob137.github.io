@@ -102,3 +102,4 @@ One per post, never reused. Paintings, prints, photographs, anything with a usab
 | 2026-12-05-a-week-per-token | Katsushika Hokusai | In the Mountains of Tōtōmi Province, from Thirty-six Views of Mount Fuji (c. 1830–32) | File:冨嶽三十六景 遠江山中-In the Mountains of Tōtomi Province (Tōtomi sanchū), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei) MET DP140988.jpg (CC0) |
 | 2026-12-08-revealed-preferences | Ernst Haeckel | Mycetozoa (slime moulds), plate 93 of Kunstformen der Natur (1904), 3:2 detail of the upper half | File:Haeckel Mycetozoa.jpg (public domain) |
 | 2026-12-12-within-earshot | Utagawa Hiroshige | Vesper Bell at Mii Temple, Lake Biwa (c. 1835) | File:近江八景之内 三井晩鐘-Vesper Bell at Mii Temple, Lake Biwa MET DP122119.jpg (CC0) |
+| 2026-12-12-the-second-choice | Vincent van Gogh | Two Crabs (1889) | File:Vincent van Gogh - Two Crabs (1889).jpg (public domain) |
