@@ -1,8 +1,10 @@
 # Site settings
-title: Robert Kirby's Blog
-description: Thoughts on software, technology, and other musings.
+title: Robert Kirby
+description: Posts on AI, software and learning, and Liminal Time, a podcast of unhurried conversations.
 author: Robert Kirby
+lang: en-GB
 email: rob137@users.noreply.github.com
+podcast_url: "https://liminaltimepodcast.com"
 
 # URL settings - update 'baseurl' if hosting in a subdirectory
 url: "https://rob137.github.io"
@@ -12,10 +14,10 @@ baseurl: ""
 markdown: kramdown
 highlighter: rouge
 permalink: /:year/:month/:day/:title/
+timezone: Etc/UTC
 
-# Pagination (optional, requires jekyll-paginate plugin)
-# paginate: 5
-# paginate_path: "/page:num/"
+plugins:
+  - jekyll-seo-tag
 
 # Exclude from build
 exclude:

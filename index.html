@@ -1,25 +1,24 @@
 ---
 layout: default
-title: Home
+title: Posts and conversations
+description: Rob Kirby on AI, software and learning, with selected posts and the Liminal Time podcast.
 ---
-<ul class="post-list">
-  {% for post in site.posts %}
-  <li class="post-list-item">
-    <h2 class="post-list-title">
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    </h2>
-    <p class="post-list-meta">
-      <time datetime="{{ post.date | date_to_xmlschema }}">
-        {{ post.date | date: "%B %-d, %Y" }}
-      </time>
-    </p>
-    {% if post.excerpt %}
-    <p class="post-list-excerpt">{{ post.excerpt | strip_html | truncatewords: 50 }}</p>
-    {% endif %}
-  </li>
-  {% endfor %}
-</ul>
+<header class="home-intro">
+  <h1>Posts and conversations</h1>
+  <p>I'm Rob Kirby, a software developer near Oxford. I post about working with AI and things I'm trying to understand. I also host <a href="{{ site.podcast_url }}">Liminal Time</a>, a podcast of unhurried conversations.</p>
+  <p class="intro-links"><a href="{{ '/about/' | relative_url }}">About me</a> <span aria-hidden="true">&middot;</span> <a href="{{ '/now/' | relative_url }}">What I'm doing now</a></p>
+</header>
 
-{% if site.posts.size == 0 %}
-<p>No posts yet. Check back soon!</p>
-{% endif %}
+<section class="home-section" aria-labelledby="start-here">
+  <h2 id="start-here">Start here</h2>
+  {% include selected-writing.html %}
+</section>
+
+<section class="home-section" aria-labelledby="latest">
+  <div class="section-heading">
+    <h2 id="latest">Latest</h2>
+    <a href="{{ '/writing/' | relative_url }}">All posts &rarr;</a>
+  </div>
+  {% include post-list.html limit=6 heading=3 %}
+  <p><a href="{{ '/writing/' | relative_url }}">Browse all {{ site.posts.size }} posts &rarr;</a></p>
+</section>
