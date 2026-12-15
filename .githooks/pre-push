@@ -4,6 +4,7 @@
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$SCRIPT_DIR/lib/post-checks.sh"
+python3 "$SCRIPT_DIR/lib/check-site.py" push || exit 1
 
 tz_errors=()
 future_errors=()
