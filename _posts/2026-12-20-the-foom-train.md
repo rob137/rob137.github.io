@@ -36,7 +36,13 @@ Give the robot a conversation in which two people are talking past one another a
 
 Apparently I now expect the machine to understand the two of us better than we understand one another. At some point this year that became a perfectly reasonable expectation.
 
-There's a [Tim Urban cartoon](https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html) in which a group of people are waiting on the platform at Human-Level Intelligence Station. They see the train coming and it goes straight through the station at such a speed it blows their hair back.
+<figure id="human-level-intelligence-station" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 0.75rem; margin: 2rem 0;">
+  <img src="/assets/images/2026-12-20-the-foom-train-panel-1.webp" alt="Five people wait on the platform at Human-Level Intelligence Station." width="1376" height="1124" loading="lazy" style="margin: 0;">
+  <img src="/assets/images/2026-12-20-the-foom-train-panel-2.webp" alt="One spots the approaching train and says, “Hey look! AI is arriving.”" width="1376" height="1124" loading="lazy" style="margin: 0;">
+  <img src="/assets/images/2026-12-20-the-foom-train-panel-3.webp" alt="Another points down the track. “It’s coming FAST!”" width="1376" height="1124" loading="lazy" style="margin: 0;">
+  <img src="/assets/images/2026-12-20-the-foom-train-panel-4.webp" alt="The train has already shot through the station, blowing the passengers’ hair back." width="1376" height="1124" loading="lazy" style="margin: 0;">
+  <figcaption style="grid-column: 1 / -1; text-align: right; font-size: 0.75rem; line-height: 1.5; color: var(--color-text-secondary);">Tim Urban, <a href="https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-2.html">Wait But Why</a> (2015)</figcaption>
+</figure>
 
 I think this is happening in a sort of fractal way. Even "good with young children" decomposes into God knows how many things. How do you know whether she'd like you to have another guess or she's dying to tell you what it was? Are you still interested in what she's going to come back with three quarters of an hour later? I'd have put that last one down to temperament.
 
